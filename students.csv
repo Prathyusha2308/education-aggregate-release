@@ -1,0 +1,5 @@
+student_id,email,cohort,score
+1,a@example.invalid,North,70
+2,b@example.invalid,North,80
+3,c@example.invalid,North,90
+4,d@example.invalid,South,95
